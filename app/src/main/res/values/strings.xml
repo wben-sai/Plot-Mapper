@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Plot Mapper</string>
+    <string name="wax_ben">WAX BEn</string>
+    <string name="clear_points">Clear Points</string>
+    <string name="add_plot">Add Plot</string>
+    <string name="there_is_no">There is no map inserted.</string>
+    <string name="plot_details">Plot Details</string>
+</resources>
